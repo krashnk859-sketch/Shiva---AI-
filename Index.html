@@ -1,0 +1,24 @@
+!DOCTYPE html>
+<html>
+<head>
+<title>Shiva AI</title>
+</head>
+<body style="background:black; color:white; text-align:center;">
+
+<h1>SHIVA AI 🤖</h1>
+<h3>Welcome to Shiva AI</h3>
+
+<input id="question" placeholder="Ask me anything">
+<button onclick="ask()">Ask</button>
+
+<p id="answer"></p>
+
+<script>
+function ask(){
+let q=document.getElementById("question").value;
+document.getElementById("answer").innerHTML="Welcome to Shiva AI! You asked: "+q;
+}
+</script>
+
+</body>
+</html>
