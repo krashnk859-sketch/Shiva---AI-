@@ -1,27 +1,50 @@
-!DOCTYPE html>
-<html>
+
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shiva AI</title>
+<style>
+body {
+ background:#07111f;
+ color:white;
+ font-family:Arial;
+ text-align:center;
+ padding:20px;
+}
+h1 {color:#00c8ff;}
+input {
+ padding:12px;
+ width:65%;
+ border-radius:8px;
+}
+button {
+ padding:12px;
+ background:#00aaff;
+ color:white;
+ border:0;
+ border-radius:8px;
+}
+</style>
 </head>
-<body style="background:black; color:white; text-align:center;">
-
+<body>
 <h1>SHIVA AI 🤖</h1>
-<h3>Welcome to Shiva AI</h3>
-
-<input id="question" placeholder="Ask me anything">
-<button onclick="ask()">Ask</button>
-
-<p id="answer"></p>
+<h2>Welcome to Shiva AI</h2>
+<p>Your AI Assistant</p>
+<h3>Shiva AI Chat</h3>
+<input id="msg" placeholder="Ask Shiva AI anything...">
+<button onclick="send()">Send</button>
+<p id="reply"></p>
 
 <script>
-function ask(){
-let q=document.getElementById("question").value;
-document.getElementById("answer").innerHTML="Welcome to Shiva AI! You asked: "+q;
+function send(){
+let q=document.getElementById("msg").value;
+document.getElementById("reply").innerText=
+"Shiva AI: My AI brain is under development. Welcome!";
 }
 </script>
-
 </body>
 </html>
-<h2>Shiva AI Chat</h2>
-<input type="text" placeholder="Ask Shiva AI anything...">
-<button>Send</button>
+
